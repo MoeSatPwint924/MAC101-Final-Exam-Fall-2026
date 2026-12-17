@@ -2,8 +2,8 @@
  * CS101 Final Exam - File 1: sort_array.cpp
  * The Logic Test: Sorting an Array
  *
- * Student Name: ________________________
- * Date: ________________________
+ * Student Name: Moe Sat Pwint
+ * Date: Dec 17 2026
  *
  * OBJECTIVE:
  * Write a program that sorts an array of 100 integers in ascending order.
@@ -66,10 +66,32 @@ int main()
   //         }
   //     }
   // }
+  cout << "Array before sorting (first 20 elements):" << endl;
+  for (int i = 0; i < 100; i++)
+  {
+    cout << numbers[i] << " ";
+  }
+  cout << endl;
 
+  for (int i = 0; i < SIZE - 1; i++)
+  {
+    for (int j = 0; j < SIZE - 1 - i; j++)
+    {
+      if (numbers[j] > numbers[j + 1])
+      {
+        int temp = numbers[j];
+        numbers[j] = numbers[j + 1];
+        numbers[j + 1] = temp;
+      }
+    }
+  }
   // TODO: Display the array AFTER sorting
   cout << "\nArray after sorting:" << endl;
   // Hint: Print the first 10-20 elements to verify they're now in order (should be 1, 2, 3, ...)
-
+for (int i = 0; i < 100; i++)
+  {
+    cout << numbers[i] << " ";
+  }
+  cout << endl;
   return 0;
 }
